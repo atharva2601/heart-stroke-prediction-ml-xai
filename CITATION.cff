@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Heart Stroke Prediction using Machine Learning and Explainable AI (XAI)"
+message: "If you use this project in your research or work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Patel
+    given-names: Atharva
+    email: atharva.pce19@sot.pdpu.ac.in
+    affiliation: "Dept. of Computer Science and Engineering, Pandit Deendayal Energy University, Gandhinagar, India"
+repository-code: "https://github.com/atharva-patel/heart-stroke-prediction-ml-xai"
+license: MIT
+version: 1.0.0
+date-released: "2026-02-24"
+abstract: >
+  An end-to-end machine learning pipeline for binary stroke prediction using the
+  Kaggle Healthcare Stroke Dataset (5,110 records). Compares Logistic Regression (78%),
+  Decision Tree (73%), AutoML via auto-sklearn (95%), and H2O Driverless AI with
+  Explainable AI (95.84%). H2O XAI feature importance identifies Age as the dominant
+  predictor, followed by BMI and smoking status. Includes full preprocessing pipeline,
+  EDA, 13 result figures, and classification reports.
+keywords:
+  - machine learning
+  - healthcare ai
+  - stroke prediction
+  - explainable ai
+  - xai
+  - h2o driverless ai
+  - scikit-learn
+  - automl
+  - classification
+  - class imbalance
+  - lightgbm
+  - medical ai

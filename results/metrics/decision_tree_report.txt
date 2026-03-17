@@ -1,0 +1,21 @@
+Decision Tree Classification Report (Notebook Output)
+
+Source: 01_eda_classical_ml.ipynb (saved output)
+Reported Accuracy (notebook print): 64.29%
+
+Confusion Matrix (inferred from the classification report values):
+[[26, 16],
+ [14, 28]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.65      0.62      0.63        42
+           1       0.64      0.67      0.65        42
+
+    accuracy                           0.64        84
+   macro avg       0.64      0.64      0.64        84
+weighted avg       0.64      0.64      0.64        84
+
+Note:
+- I reconstructed the confusion matrix because the saved decision-tree confusion-matrix image was not present in the notebook outputs.

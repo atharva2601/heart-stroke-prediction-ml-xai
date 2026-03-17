@@ -1,0 +1,27 @@
+AutoML / XAI Summary
+
+A) Auto-sklearn (Notebook Output)
+Source notebook: 02_automl_xai.ipynb
+
+Leaderboard:
+          rank  ensemble_weight  type  cost duration
+model_id
+1            1              1.0  <NA>  <NA>     <NA>
+
+Test Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.95      1.00      0.97      1938
+           1       0.00      0.00      0.00       106
+
+    accuracy                           0.95      2044
+   macro avg       0.47      0.50      0.49      2044
+weighted avg       0.90      0.95      0.92      2044
+
+B) H2O Driverless AI / XAI (Paper)
+Source: final_project_report.docx
+
+- H2O DAI run settings (paper): Accuracy=9, Time=3, Interpretability=10
+- Train accuracy reported in paper body: 95.33% (LIGHTGBM model)
+- Final XAI accuracy reported in conclusion: ~95.84%
+- Paper notes Age as the most influential feature.

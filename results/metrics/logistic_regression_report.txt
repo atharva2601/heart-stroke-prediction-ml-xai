@@ -1,0 +1,18 @@
+Logistic Regression Classification Report (Notebook Output)
+
+Source: 01_eda_classical_ml.ipynb (saved output)
+Test Confusion Matrix:
+[[28, 14],
+ [ 8, 34]]
+
+Accuracy: 73.81% (62/84)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.78      0.67      0.72        42
+           1       0.71      0.81      0.76        42
+
+    accuracy                           0.74        84
+   macro avg       0.75      0.74      0.74        84
+weighted avg       0.75      0.74      0.74        84

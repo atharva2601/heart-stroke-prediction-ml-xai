@@ -1,0 +1,8 @@
+model,source,accuracy_pct,precision_macro,recall_macro,f1_macro,minority_recall,note
+Logistic Regression,Research paper,78.0,,,,,Paper-reported result
+Logistic Regression,Notebook (saved output),73.81,0.75,0.74,0.74,0.81,Notebook classification report
+Decision Tree,Research paper,73.0,,,,,Paper-reported result
+Decision Tree,Notebook (saved output),64.29,0.64,0.64,0.64,0.67,Notebook classification report
+AutoML - auto-sklearn,Notebook (saved output),95.0,0.47,0.50,0.49,0.00,WARNING: minority class recall=0.00 — class imbalance exploit
+H2O Driverless AI XAI,Research paper,95.84,,,,,LightGBM — Accuracy=9 Time=3 Interpretability=10 (H2O DAI)
+H2O Driverless AI (train),Research paper,95.33,,,,,Train accuracy on LIGHTGBM model (H2O DAI)
